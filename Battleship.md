@@ -5,6 +5,8 @@ This is (probably in 99% of games) the most important section of the GDD. It’s
 Since this section can become humongous, we went ahead and divided it in sub-sections that made sense to us. Of course, this is a very subjective topic and what works for us may not work for you.
 4.1.	Goals
 
+Battleship is the classic nautical strategy game. Two parties place a fleet of ships and then blindly fires into the sea until one fleet is completely destroyed.
+
 In short, why is the player playing your game? It’s good to add this to a separate section so you don’t have to guess while reading through the whole GDD.
 For example:
 Overall (long term): Help Gnumies return home
@@ -30,15 +32,6 @@ This is where you describe your proper game mechanics. Spare no words, when you 
 
 There are complete books and sites with materials about how to describe game mechanics, so we’ll not elaborate with examples here.
 
-
-
-4.4.	Items and power-ups
-
-We use this section to elaborate on the Game Mechanics. In order to avoid having a single section with everything in our brains poured into it, we use the section above to describe the core mechanics, and this section to talk about things that can be added to the game in order to improve the fun and empower the player.
-So, if your game is a match-3 game, then in the previous section you’d go and describe exactly how a match-3 game would work (and adding your variations to the formulae).
-In this section you’d add every power up and item the player can use/encounter/buy and how they would affect the core gameplay.
-For example:
-When finishing a world, you could get a power up related to that world. For example, finishing the volcano world, can give you an item that makes red Gnumies more powerful. It could be a scarf, or something they can wear, and those items could be seen in-game later. You can level up items using in-game currency, or use real money to acquire in-game currency packs…. 
 
 4.5.	Progression and challenge
 
