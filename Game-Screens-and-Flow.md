@@ -1,11 +1,15 @@
+These are lists of elements on each screen.
+
+-> indicates flow to a different screen.
+
 __Main Menu__
 
 The main menu.
 
 - New Game -> Place Battleships
 - Continue Game -> Game Screen
-- Difficulty
-- High Score
+- Difficulty: Clicking this toggles between three difficulty levels.
+- High Score -> High score
 - Quit
 
 __Place Battleships__
