@@ -6,6 +6,7 @@ Game-board and environment
 10x10 Grid (game environment)
 Ocean vector (background image)
 Explosion (when a ship is hit)
+Splash (when ship is not hit)
 ```
 Ships
 ```
@@ -17,3 +18,11 @@ Patrol Craft
 ```
 
 ### Audio Assets
+```
+Menu Music
+Gameplay Music
+Attack Sound
+Hit / Explosion Sound
+Miss / Splash Sound
+Sinking Sound
+```
