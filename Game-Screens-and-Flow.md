@@ -4,7 +4,7 @@ Continue Game -> Game Screen
 Difficulty
 High Score
 Quit
-
+#
 __Place Battleships__
 A button for each available ship type
 A grid where the player can place ships.
