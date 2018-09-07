@@ -1,6 +1,11 @@
-# Meeting Minutes
+# Meeting Minutes  
+=============================  
+
+.  
+
 Date/Location: 7-September-2018 at 9:30 in EN310
-Francis Nomira Mobin
+Francis Nomira Mobin  
+
 Information Updates/Reminders
 =============================
 * Last week was about converting and documenting the code  
@@ -57,7 +62,8 @@ Yes
 ### What processes worked  
 Some team report stuff needs finishing
 We didn't communicate at all during the week. We could do that more.
-Changed slack settings to generate notifications.
+Changed slack settings to generate notifications.  
+We need to use the trello board better.  
 
 ### Action(s) to create/update your team on Slack so that you can see a log of
 ### Trello activities during the iteration  
