@@ -1,20 +1,20 @@
 ## Identified bugs:  
   
-During setup, grid interactions are off by 3 squares on the y axis and clicking  
+1. During setup, grid interactions are off by 3 squares on the y axis and clicking  
 above the game grid allows access to the top squares.  
 
-Sometimes clicking the buttons above the grid will cause grid events instead of  
+2. Sometimes clicking the buttons above the grid will cause grid events instead of  
 button events.  
   
-Buttons on the placement screen do not communicate what they do.  
+3. Buttons on the placement screen do not communicate what they do.  
   
-During game 'shots' increases if you click a square you have already hit.  
+4. During game 'shots' increases if you click a square you have already hit.  
   
-Cannot save High Score  
+5. Cannot save High Score  
   
-AI difficulty is set to hard for all options  
+6. AI difficulty is set to hard for all options  
   
-During setup it there should be a 'ghost ship' to assist in placement.  
+7. It is hard to tell where a ship is supposed to go during placement.  
 
 ## Tasks:  
 
@@ -23,6 +23,7 @@ During setup it there should be a 'ghost ship' to assist in placement.
 	clicks.	Find the values that determine the bounds of the setup grid. They  
 	might be in DeploymentController.  
 	Change them so they match the grid displayed on screen.  
+This should address bugs 1 and 2  
 	estimated 3 hour  
 	  
 	Mobin  
@@ -31,6 +32,7 @@ During setup it there should be a 'ghost ship' to assist in placement.
 	Show the silhouette of the selected ship below the player's cursor, to  
 	indicate where the ship will be placed when the player clicks.  
 	See commented code in DeploymentController.  
+This should address bug 7  
 	estimated 2 hour  
 	  
 	Nomira  
@@ -38,6 +40,7 @@ During setup it there should be a 'ghost ship' to assist in placement.
 ### Label the buttons on the deployment screen     
 	This will make it clear what the buttons do.    
 	See commented code in DeploymentController  
+This should address bug 3  
 	estimated 1 hour  
 	  
 	Nomira  
@@ -45,6 +48,7 @@ During setup it there should be a 'ghost ship' to assist in placement.
 ### Fix 'Have already attacked coords' counts as shot  
 	Open 'SeaGrid' go to HitTile() function.  
 	Move some of the logic inside a 'else' after 'If _GameTiles(row, col).Shot'  
+This should address bug 4  
 	estimated 1 hour  
 	  
 	Francis  
@@ -53,6 +57,7 @@ During setup it there should be a 'ghost ship' to assist in placement.
 	Changing the difficulty on the main menu currently has no effect. Fix it.  
 	Change code in settings menu.  
 	Change code that creates ai players.  
+This should address bug 6  
 	estimated 2 hours  
 	  
 	Francis  
@@ -64,6 +69,7 @@ During setup it there should be a 'ghost ship' to assist in placement.
 	HighScoreController probably somewhere in ReadHighScore  
 	Seems like it should go in the HighScoreController script, in the  
 	ReadHighScore() function.  
+This should address bug 5  
 	estimated 2 hours  
 	  
 	Mohammed  
