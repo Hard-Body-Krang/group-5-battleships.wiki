@@ -1,41 +1,65 @@
-Tasks:  
-Fix setup grid  
-	Find the values that determine the bounds of the setup grid.  
-	Might be in DeploymentController  
+## Identified bugs:  
+  
+During setup, grid interactions are off by 3 squares on the y axis and clicking  
+above the game grid allows access to the top squares.  
+
+Sometimes clicking the buttons above the grid will cause grid events instead of  
+button events.  
+  
+Buttons on the placement screen do not communicate what they do.  
+  
+During game 'shots' increases if you click a square you have already hit.  
+  
+Cannot save High Score  
+  
+AI difficulty is set to hard for all options  
+  
+During setup it there should be a 'ghost ship' to assist in placement.  
+
+## Tasks:  
+
+### Fix setup grid   
+	On the setup screen ships are deployed 3 squares below the square the user  
+	clicks.	Find the values that determine the bounds of the setup grid. They  
+	might be in DeploymentController.  
 	Change them so they match the grid displayed on screen.  
 	estimated 3 hour  
 	  
 	Mobin  
 	  
-Make squares change color before ship is placed during deployment  
-	Will allow player to see where they are placing the ship.  
-	See commented code in DeploymentController  
+### Make squares change color before ship is placed during deployment  
+	Show the silhouette of the selected ship below the player's cursor, to  
+	indicate where the ship will be placed when the player clicks.  
+	See commented code in DeploymentController.  
 	estimated 2 hour  
 	  
 	Nomira  
 	  
-Label the buttons on the deployment screen     
+### Label the buttons on the deployment screen     
 	This will make it clear what the buttons do.    
 	See commented code in DeploymentController  
 	estimated 1 hour  
 	  
 	Nomira  
 	  
-Fix 'Have already attacked coords' counts as shot  
+### Fix 'Have already attacked coords' counts as shot  
 	Open 'SeaGrid' go to HitTile() function.  
 	Move some of the logic inside a 'else' after 'If _GameTiles(row, col).Shot'  
 	estimated 1 hour  
 	  
 	Francis  
 	  
-Allow the player to change difficulty  
+### Allow the player to change difficulty  
+	Changing the difficulty on the main menu currently has no effect. Fix it.  
 	Change code in settings menu.  
 	Change code that creates ai players.  
 	estimated 2 hours  
 	  
 	Francis  
 	  
-Allow the game to save high scores  
+### Allow the game to save high scores  
+	High scores are reset when the game is closed. Change the program so that  
+	high scores are saved to highscores.txt.  
 	Call SaveScores() when a new highscore is set.  
 	HighScoreController probably somewhere in ReadHighScore  
 	Seems like it should go in the HighScoreController script, in the  
