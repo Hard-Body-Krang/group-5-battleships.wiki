@@ -1,51 +1,24 @@
-These are lists of elements on each screen.
+# Game Flow  
 
--> indicates flow to a different screen.
+This chart describes the player's path between screens and the game flow.  
+![Game Flow](http://drive.google.com/uc?export=view&id=1jln29F9Sbq-350XmljyVJtOylmufvIAU)
 
-__Main Menu__
+# Game Screens  
 
-The main menu.
+These are the screens described in the flow chart.  
 
-- New Game -> Place Battleships
-- Continue Game -> Game Screen
-- Difficulty: Clicking this toggles between three difficulty levels.
-- High Score -> High score
-- Quit
+### Main Menu  
 
-__Place Battleships__
+![Main Menu](http://drive.google.com/uc?export=view&id=1dhGMS_ZLnWe6PQugWgeEGrtH2bGSr2WK)
 
-The player must arrange their battleships on the grid.
+### Setup  
 
-- A button for each available ship type
-- A grid where the player can place ships.
-- Done -> Game Screen
-- Cancel -> Main Menu
+![Setup](http://drive.google.com/uc?export=view&id=1t75RU01S1wEk6XBMVsT_YGYF2oqPN-gJ)
 
-__Game Screen__
+### Gameplay  
 
-Try to hit battleships.
+![Gameplay](http://drive.google.com/uc?export=view&id=11Idn0zzn21Ze2xW0LXfo13DE-7B_1KlS)
 
-- A grid showing the player's ships
-- A grid showing the enemies ships
-- Pause button -> Pause Menu
+### High Scores Table  
 
-__Pause Menu__
-
-The pause menu.
-
-- Save and Quit
-- Quit
-
-__Win Screen/Enter High Score__
-
-- Text field for entering name
-- Submit
-
-__Lose Screen__
-
--> Main Menu
-
-__High Score Screen__
-
-- Clear High Scores
-- Back -> Main Menu
+![High Scores table](http://drive.google.com/uc?export=view&id=1yiACntElgs_-k1JQ4Nfs6R4g2LlPV_8i)
