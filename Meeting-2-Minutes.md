@@ -1,6 +1,8 @@
 # Meeting 2  
 
-Date/Location: 5-April-2018 at 10:30 in EN310  
+Date/Location: 31-August-2018 at 80:30 in EN310  
+Start Time: 9:40
+End Time: 10:20
 
 Information Updates/Reminders
 =============================
