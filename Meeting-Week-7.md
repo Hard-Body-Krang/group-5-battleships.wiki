@@ -1,4 +1,4 @@
-# # Meeting Agenda_________________________________________________________________  
+# Meeting Agenda 
   
 ## Team Reports____  
 Week 1			x  
@@ -37,7 +37,7 @@ Once our program compiles we should fix the logical errors.
 Was there a problem with the tasks I wrote?  
 Do we need new ones?  
   
-# Notes____  
+# Notes  
 Record meeting this time for better notes.  
 Week 4+ pass tasks should have team report built in.  
 Need to create a new branch which the C#.  
