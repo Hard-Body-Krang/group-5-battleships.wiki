@@ -43,3 +43,14 @@ Week 4+ pass tasks should have team report built in.
 Need to create a new branch which the C#.  
 Talked with Isuru. He told me we can use the codebase from blackboard.
   
+   
+Team report 3 is done.
+Nomira has a working build had has fixed some logic errors:
+
+Nomira is doing models
+Mobin is cleaning up the git and uploading the files.
+Nomira week 6
+I'm doing week 5
+Mobin is doing week 7
+
+Try the call function in slack
