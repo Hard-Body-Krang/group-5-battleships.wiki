@@ -47,7 +47,8 @@ Talked with Isuru. He told me we can use the codebase from blackboard.
 Team report 3 is done.  
 Nomira has a working build had has fixed some logic errors:  
 
-Nomira is doing models  
+I'm writing about documentation in our code
+Nomira is doing the same for the 'models' folder  
 Mobin is cleaning up the git and uploading the files.  
 Nomira week 6  
 I'm doing week 5  
