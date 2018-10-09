@@ -3,7 +3,7 @@
 
 .  
 
-Date/Location: 7-September-2018 at 9:30 in EN310
+Date/Location: 7-September-2018 at 9:30 in EN310  
 Francis Nomira Mobin  
 
 Information Updates/Reminders
