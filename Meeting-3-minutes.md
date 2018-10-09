@@ -60,8 +60,8 @@ Yes
 
 ## Process retrospective
 ### What processes worked  
-Some team report stuff needs finishing
-We didn't communicate at all during the week. We could do that more.
+Some team report stuff needs finishing  
+We didn't communicate at all during the week. We could do that more.  
 Changed slack settings to generate notifications.  
 We need to use the trello board better.  
 
