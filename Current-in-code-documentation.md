@@ -6,7 +6,9 @@ public static class GameResources
 public static void FreeResourses  
 These are both in deployment controller.  
 There are a bunch of private classes that don't have descriptions as well, but I'm not sure that matters.  
-
+  
+The next section is XML but it doesn't look like it because this doc is in markdown.  
+  
 ## battleships.xml
 <?xml version="1.0"?>  
 <doc>  
