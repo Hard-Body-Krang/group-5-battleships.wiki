@@ -12,6 +12,7 @@ The next section is XML but it doesn't look like it because this doc is in markd
 ## battleships.xml
 <?xml version="1.0"?>  
 <doc>  
+  
     <assembly>  
         <name>MyGame</name>  
     </assembly>  
